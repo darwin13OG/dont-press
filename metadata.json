@@ -1,0 +1,6 @@
+{
+  "name": "EL BOTÓN INÚTIL: La Prueba de Paciencia",
+  "description": "Un videojuego web cómico, impredecible y adictivo donde desafías a un botón viviente, sarcástico y tramposo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
